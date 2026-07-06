@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selfwork Operatori 3</title>
+</head>
+<body>
+
+    <h1>Calcolatrice con Input Utente</h1>
+    <p>Fai click con il tasto destro sulla pagina, seleziona "Ispeziona" e vai sulla scheda "Console" per vedere i risultati!</p>
+
+    <script>
+        // 1. Chiediamo all'utente di inserire i due numeri e li convertiamo in numeri veri
+        let num1 = Number(prompt("Inserisci il primo numero:"));
+        let num2 = Number(prompt("Inserisci il secondo numero:"));
+
+        // 2. Eseguiamo tutte le operazioni matematiche richieste
+        let somma = num1 + num2;
+        let sottrazione = num1 - num2;
+        let moltiplicazione = num1 * num2;
+        let divisione = num1 / num2;
+        let potenza = num1 ** num2; // L'operatore ** esegue l'elevamento a potenza
+
+        // 3. Stampiamo in console la frase esatta con tutti i risultati
+        console.log("Con i numeri da te scelti, i risultati delle varie operazioni sono: somma (" + somma + "), sottrazione (" + sottrazione + "), moltiplicazione (" + moltiplicazione + "), divisione (" + divisione + "), potenza (" + potenza + ")");
+    </script>
+</body>
+</html>
